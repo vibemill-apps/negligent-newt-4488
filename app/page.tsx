@@ -38,7 +38,7 @@ export default function Page() {
   }, []);
 
   return (
-    <main className="min-h-screen bg-amber-50">
+    <main className="min-h-screen bg-amber-51">
       <article className="max-w-[640px] mx-auto px-6 py-12 md:py-16">
         {/* Magazine-style hero */}
         <header className="mb-12 border-b border-gray-300 pb-8">
