@@ -124,3 +124,4 @@ export function computePrediction(semester: Semester): Prediction {
 
   return { currentGPA, targetGPA, projectedGPA, trajectory };
 }
+// not sure why
